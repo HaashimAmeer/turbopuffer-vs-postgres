@@ -58,6 +58,13 @@ Ranking: `ts_rank` counts how often your words show up in a doc, but it doesn't 
 
 Cost: an OR query matches a lot. That cheque question matched 17,446 of the 57,638 docs (30%), and Postgres had to score every one of them before sorting - 31.9 ms. That number grows with the table. The plans are in `results/explain.txt`.
 
+Here's what that looks like on one question - *"Is there a reason to buy a 0% yield bond?"*
+
+- turbopuffer's #1 result: *"No, there isn't. There are a number of reasons that institutions buy these bonds but as an individual you're likely better off in a low-yield cash account..."*
+- Postgres' #1 result: a long general essay on why bonds are a reasonable investment. None of the right answers made its top 10.
+
+The same off-topic answer (*"The general answer to this is 'yes'..."*, about insurance for millionaires) came back #1 in Postgres for questions about LLC paperwork and investment scams too. It's long and full of common words, and without IDF, common words are enough to win.
+
 There are Postgres extensions that add real BM25 (ParadeDB's pg_search, VectorChord-BM25). I didn't test them and they'd probably close a lot of this gap - but that's one more thing to install & run.
 
 ### Vector search is a tie
@@ -91,6 +98,15 @@ Postgres used 330 MB on disk (118 MB of that is the HNSW index). turbopuffer cou
 Usage for this whole thing was about 20 cents - $0.13 of writes, under a cent for ~4,000 queries, and $0.04/month of storage. At this size the Launch plan's $16/month minimum *is* the cost.
 
 Where it starts to matter is scale. HNSW wants its index in RAM, and at about 2 KB per doc that's ~20 GB per 10M docs, before counting the table itself. turbopuffer keeps data on object storage at $0.33/GB-month and caches what's being queried.
+
+## What this doesn't show
+
+- One dataset. FiQA is long, conversational finance questions. Short queries like names, SKUs or error codes would likely look different, especially for keyword search.
+- Small scale. 57K docs fits in memory on a laptop. That's Postgres' best case and turbopuffer's least interesting one.
+- No cold cache. Every turbopuffer query came back cached, so the object storage tradeoff never showed up in my numbers.
+- Postgres on my laptop vs turbopuffer in the cloud. I report turbopuffer's server time to make that fairer, but it's not the same hardware.
+- Built-in Postgres full-text search only. pg_search or VectorChord-BM25 would be the fairer keyword comparison.
+- Defaults mostly. I didn't tune BM25 settings or HNSW build parameters on either side.
 
 ## Things I ran into
 
