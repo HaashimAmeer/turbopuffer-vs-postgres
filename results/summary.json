@@ -1,0 +1,174 @@
+{
+  "pg_keyword_and": {
+    "ndcg@10": 0.0554,
+    "recall@10": 0.0595,
+    "zero_result_pct": 60.6,
+    "latency_ms": {
+      "p50": 0.2,
+      "p90": 0.5,
+      "p99": 3.5
+    },
+    "first_pass_latency_ms": {
+      "p50": 0.2,
+      "p90": 0.7,
+      "p99": 4.3
+    },
+    "very_first_query_ms": 4.4
+  },
+  "pg_keyword": {
+    "ndcg@10": 0.1469,
+    "recall@10": 0.1907,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 21.8,
+      "p90": 38.1,
+      "p99": 51.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 20.1,
+      "p90": 36.5,
+      "p99": 51.0
+    },
+    "very_first_query_ms": 64.4
+  },
+  "pg_vector": {
+    "ndcg@10": 0.3972,
+    "recall@10": 0.4585,
+    "zero_result_pct": 0.0,
+    "ann_recall_vs_exact": 0.9809,
+    "latency_ms": {
+      "p50": 0.7,
+      "p90": 1.0,
+      "p99": 1.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 0.8,
+      "p90": 1.1,
+      "p99": 1.6
+    },
+    "very_first_query_ms": 3.1
+  },
+  "pg_hybrid": {
+    "ndcg@10": 0.3237,
+    "recall@10": 0.4079,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 24.4,
+      "p90": 40.5,
+      "p99": 51.9
+    },
+    "first_pass_latency_ms": {
+      "p50": 24.5,
+      "p90": 41.5,
+      "p99": 54.1
+    },
+    "very_first_query_ms": 42.5
+  },
+  "pg_vector_ef40": {
+    "ndcg@10": 0.3852,
+    "recall@10": 0.4437,
+    "zero_result_pct": 0.0,
+    "ann_recall_vs_exact": 0.9477
+  },
+  "tp_keyword": {
+    "ndcg@10": 0.2527,
+    "recall@10": 0.3194,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 27.4,
+      "p90": 31.4,
+      "p99": 40.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 26.8,
+      "p90": 30.9,
+      "p99": 40.3
+    },
+    "very_first_query_ms": 78.5,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 15.0,
+      "p99": 22.5
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 15.0,
+      "p99": 22.0
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "tp_vector": {
+    "ndcg@10": 0.3987,
+    "recall@10": 0.457,
+    "zero_result_pct": 0.0,
+    "ann_recall_vs_exact": 0.9799,
+    "latency_ms": {
+      "p50": 27.7,
+      "p90": 32.8,
+      "p99": 78.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 28.0,
+      "p90": 33.1,
+      "p99": 56.5
+    },
+    "very_first_query_ms": 29.6,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 17.0,
+      "p99": 50.1
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 50.1
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "tp_hybrid": {
+    "ndcg@10": 0.3633,
+    "recall@10": 0.4362,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 28.3,
+      "p90": 32.9,
+      "p99": 40.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 27.9,
+      "p90": 32.8,
+      "p99": 50.6
+    },
+    "very_first_query_ms": 27.0,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 23.5
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 23.0
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "_tp_billable_bytes_queried": 6635520000000
+}

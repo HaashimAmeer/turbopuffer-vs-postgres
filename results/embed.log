@@ -1,0 +1,31 @@
+  2000/57638 docs      93s  rss 1.44 GB  available 25.1 GB
+  4000/57638 docs     184s  rss 1.48 GB  available 23.7 GB
+  6000/57638 docs     337s  rss 1.60 GB  available 23.6 GB
+  8000/57638 docs     487s  rss 1.60 GB  available 23.5 GB
+ 10000/57638 docs     636s  rss 1.60 GB  available 23.3 GB
+ 12000/57638 docs     786s  rss 1.60 GB  available 23.5 GB
+ 14000/57638 docs     932s  rss 1.60 GB  available 23.4 GB
+ 18000/57638 docs    1078s  rss 1.60 GB  available 23.4 GB
+ 20000/57638 docs    1227s  rss 1.60 GB  available 23.6 GB
+ 22000/57638 docs    1371s  rss 1.60 GB  available 23.5 GB
+ 24000/57638 docs    1519s  rss 1.60 GB  available 23.3 GB
+ 28000/57638 docs    1674s  rss 1.60 GB  available 23.4 GB
+ 30000/57638 docs    1829s  rss 1.62 GB  available 23.4 GB
+ 32000/57638 docs    1987s  rss 1.62 GB  available 23.4 GB
+ 34000/57638 docs    2232s  rss 1.62 GB  available 23.6 GB
+ 36000/57638 docs    2384s  rss 1.62 GB  available 23.3 GB
+ 40000/57638 docs    2536s  rss 1.62 GB  available 23.4 GB
+ 42000/57638 docs    2692s  rss 1.62 GB  available 23.5 GB
+ 44000/57638 docs    2848s  rss 1.62 GB  available 23.3 GB
+ 46000/57638 docs    3002s  rss 1.62 GB  available 24.5 GB
+ 48000/57638 docs    3154s  rss 1.62 GB  available 24.1 GB
+ 52000/57638 docs    3305s  rss 1.62 GB  available 23.5 GB
+ 54000/57638 docs    3457s  rss 1.62 GB  available 26.4 GB
+ 56000/57638 docs    3610s  rss 1.62 GB  available 26.1 GB
+ 57638/57638 docs    3690s  rss 1.62 GB  available 25.2 GB
+done: (57638, 384) in 3690s
+rss 1.64 GB  available 23.6 GB
+ 54000/57638 docs    3203s  rss 1.64 GB  available 23.2 GB
+ 56000/57638 docs    3333s  rss 1.64 GB  available 26.2 GB
+ 57638/57638 docs    3439s  rss 1.64 GB  available 25.9 GB
+done: (57638, 384) in 3440s

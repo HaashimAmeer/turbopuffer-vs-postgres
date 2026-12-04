@@ -1,0 +1,106 @@
+tp_keyword done
+tp_vector done
+tp_hybrid done
+{
+  "tp_keyword": {
+    "ndcg@10": 0.2527,
+    "recall@10": 0.3194,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 27.4,
+      "p90": 31.4,
+      "p99": 40.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 26.8,
+      "p90": 30.9,
+      "p99": 40.3
+    },
+    "very_first_query_ms": 78.5,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 15.0,
+      "p99": 22.5
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 15.0,
+      "p99": 22.0
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "tp_vector": {
+    "ndcg@10": 0.3987,
+    "recall@10": 0.457,
+    "zero_result_pct": 0.0,
+    "ann_recall_vs_exact": 0.9799,
+    "latency_ms": {
+      "p50": 27.7,
+      "p90": 32.8,
+      "p99": 78.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 28.0,
+      "p90": 33.1,
+      "p99": 56.5
+    },
+    "very_first_query_ms": 29.6,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 17.0,
+      "p99": 50.1
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 50.1
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "tp_hybrid": {
+    "ndcg@10": 0.3633,
+    "recall@10": 0.4362,
+    "zero_result_pct": 0.0,
+    "latency_ms": {
+      "p50": 28.3,
+      "p90": 32.9,
+      "p99": 40.2
+    },
+    "first_pass_latency_ms": {
+      "p50": 27.9,
+      "p90": 32.8,
+      "p99": 50.6
+    },
+    "very_first_query_ms": 27.0,
+    "server_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 23.5
+    },
+    "exec_ms": {
+      "p50": 12.0,
+      "p90": 16.0,
+      "p99": 23.0
+    },
+    "cache_temps_2nd_pass": {
+      "hot": 648
+    },
+    "cache_temps_1st_pass": {
+      "hot": 648
+    },
+    "first_query_temp": "hot"
+  },
+  "_tp_billable_bytes_queried": 6635520000000
+}

@@ -1,0 +1,81 @@
+{'rows': 5000, 's': 1.21, 'billable_bytes': 11520645}
+{'rows': 5000, 's': 1.04, 'billable_bytes': 11577172}
+{'rows': 5000, 's': 1.01, 'billable_bytes': 11599435}
+{'rows': 5000, 's': 1.09, 'billable_bytes': 11545961}
+{'rows': 5000, 's': 1.16, 'billable_bytes': 11489481}
+{'rows': 5000, 's': 0.98, 'billable_bytes': 11628111}
+{'rows': 5000, 's': 1.17, 'billable_bytes': 11572177}
+{'rows': 5000, 's': 0.99, 'billable_bytes': 11540992}
+{'rows': 5000, 's': 1.24, 'billable_bytes': 11583366}
+{'rows': 5000, 's': 1.14, 'billable_bytes': 11549718}
+{'rows': 5000, 's': 1.25, 'billable_bytes': 11452605}
+{'rows': 2638, 's': 0.94, 'billable_bytes': 6083861}
+{
+  "batches": [
+    {
+      "rows": 5000,
+      "s": 1.21,
+      "billable_bytes": 11520645
+    },
+    {
+      "rows": 5000,
+      "s": 1.04,
+      "billable_bytes": 11577172
+    },
+    {
+      "rows": 5000,
+      "s": 1.01,
+      "billable_bytes": 11599435
+    },
+    {
+      "rows": 5000,
+      "s": 1.09,
+      "billable_bytes": 11545961
+    },
+    {
+      "rows": 5000,
+      "s": 1.16,
+      "billable_bytes": 11489481
+    },
+    {
+      "rows": 5000,
+      "s": 0.98,
+      "billable_bytes": 11628111
+    },
+    {
+      "rows": 5000,
+      "s": 1.17,
+      "billable_bytes": 11572177
+    },
+    {
+      "rows": 5000,
+      "s": 0.99,
+      "billable_bytes": 11540992
+    },
+    {
+      "rows": 5000,
+      "s": 1.24,
+      "billable_bytes": 11583366
+    },
+    {
+      "rows": 5000,
+      "s": 1.14,
+      "billable_bytes": 11549718
+    },
+    {
+      "rows": 5000,
+      "s": 1.25,
+      "billable_bytes": 11452605
+    },
+    {
+      "rows": 2638,
+      "s": 0.94,
+      "billable_bytes": 6083861
+    }
+  ],
+  "write_s": 13.233814001083374,
+  "index_wait_s": 369.205650806427,
+  "ready_s": 382.4394648075104,
+  "approx_row_count": 57638,
+  "approx_logical_bytes": 133143524
+}

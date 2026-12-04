@@ -1,0 +1,6 @@
+turbopuffer>=3.1
+psycopg[binary]>=3.2
+pgvector>=0.4
+numpy
+fastembed>=0.9
+matplotlib
