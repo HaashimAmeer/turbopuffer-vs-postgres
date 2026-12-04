@@ -4,6 +4,19 @@ This year I spent a lot of time making search fast in Postgres - 84.6M rows of v
 
 It's the POC I'd want to build if a team on Postgres + pgvector asked whether they should move their search to turbopuffer.
 
+## Bottom line
+
+If a team on Postgres + pgvector asked me whether to switch, here's what I'd tell them.
+
+Stay on Postgres if your search is mostly vector search over data that fits in memory. At 57K docs pgvector matched turbopuffer on quality and was faster, and you already run it.
+
+Move to turbopuffer when either of these is true:
+
+- Keyword or hybrid search matters. Postgres' built-in ranking scored 0.147 vs turbopuffer's BM25 at 0.253 on the same text, and the default Postgres query returned nothing for 60% of real questions. You can patch that with extensions, but that's more to run.
+- Your vectors are outgrowing RAM. pgvector's index took about 2 KB per doc here, so roughly 20 GB of memory per 10M docs. turbopuffer keeps data on object storage at $0.33/GB-month.
+
+Either way, test on your own queries first. Hybrid search sounded like a free win and made results worse here until I weighted it.
+
 ![nDCG@10 by search type](results/quality.png)
 
 ## Setup
